@@ -6765,3 +6765,17 @@ a:hover > .g-hero .g-knob, .g-hero:hover .g-knob { transform: translateY(-50%) t
 .sf-btn:nth-child(4)::after { animation-delay: 1.05s; }
 @keyframes hdrShine { 0% { left: -60%; } 55%, 100% { left: 135%; } }
 @media (prefers-reduced-motion: reduce) { .header-cta::after, .sf-btn::after { animation: none; display: none; } }
+
+/* ============================ BEST PRICE VEIL (tap to reveal on WhatsApp) ============================ */
+.best-veil { margin-top: .55rem; padding: .5rem .65rem; border-radius: 12px; border: 1px dashed rgba(30,111,168,.45); background: linear-gradient(180deg, rgba(79,179,219,.10), rgba(79,179,219,.04)); }
+.best-veil .bv-lbl { flex-basis: 100%; font-size: 10.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #1E6FA8; }
+.best-veil .bv-arrow { display: inline-block; animation: bvBounce 1.4s ease-in-out infinite; }
+.best-veil .pv-num { font-size: clamp(24px, 2.6vw, 30px); }
+.best-veil .pv-chip { animation: bvPulse 2.2s ease-in-out infinite; }
+.best-veil.bv-dark { border-color: rgba(143,211,238,.5); background: rgba(255,255,255,.06); margin-top: .35rem; }
+.best-veil.bv-dark .bv-lbl { color: #8FD3EE; }
+.best-veil.bv-dark .pv-num { color: #fff; }
+.bv-th { display: block; font-size: 10px; font-weight: 600; letter-spacing: .08em; opacity: .8; text-transform: uppercase; }
+@keyframes bvBounce { 0%,100% { transform: translateY(0); } 50% { transform: translateY(3px); } }
+@keyframes bvPulse { 0%,100% { box-shadow: 0 0 0 0 rgba(30,111,168,.35); } 50% { box-shadow: 0 0 0 6px rgba(30,111,168,0); } }
+@media (prefers-reduced-motion: reduce) { .best-veil .bv-arrow, .best-veil .pv-chip { animation: none; } }

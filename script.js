@@ -1,9 +1,9 @@
 // Google Ads Conversion Tracking - Kohinoor Avantara Downtown Wakad
 // IMPORTANT: create 2 NEW conversion actions for Kohinoor Avantara in Google Ads and paste their labels below
 // (kept separate from other projects so reporting stays clean)
-var AW_ID = 'AW-18582289500';
-var CONV_WHATSAPP = 'REPLACE_WHATSAPP_LABEL'; // every wa.me button + both forms
-var CONV_CALL     = 'REPLACE_CALL_LABEL';     // every tel: button (floating call + sticky bar)
+var AW_ID = 'AW-17833027272';
+var CONV_WHATSAPP = 'B44JCO2JltkdEMjNubdC'; // every wa.me button + both forms
+var CONV_CALL     = 'j3G-CKuMmNkdEMjNubdC';     // every tel: button (floating call + sticky bar)
 function trackConv(label) {
   if (typeof gtag !== 'function' || !label || label.indexOf('REPLACE_') === 0) return;
   gtag('event', 'conversion', { 'send_to': AW_ID + '/' + label });
@@ -133,7 +133,7 @@ document.addEventListener('click', function (e) {
         'Mobile%3A+%2B91+' + encodeURIComponent(mob);
 
       trackConv(CONV_WHATSAPP);
-      window.open('https://wa.me/918055709079?text=' + message, '_blank');
+      window.open('https://wa.me/918857090799?text=' + message, '_blank');
 
       const btn = form.querySelector('button[type="submit"]');
       if (btn) {
@@ -185,7 +185,7 @@ document.addEventListener('click', function (e) {
         'Mobile%3A+%2B91+' + encodeURIComponent(mob);
 
       trackConv(CONV_WHATSAPP);
-      window.open('https://wa.me/918055709079?text=' + message, '_blank');
+      window.open('https://wa.me/918857090799?text=' + message, '_blank');
 
       const btn = heroForm.querySelector('button[type="submit"]');
       if (btn) {
