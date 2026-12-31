@@ -6781,13 +6781,13 @@ a:hover > .g-hero .g-knob, .g-hero:hover .g-knob { transform: translateY(-50%) t
 @media (prefers-reduced-motion: reduce) { .best-veil .bv-arrow, .best-veil .pv-chip { animation: none; } }
 
 /* ============================ TOP PILLS: PURE BLACK GLASS (see-through, bezel-less) ============================ */
-.action-bar-wrap { background: transparent !important; border-bottom: 0 !important; box-shadow: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+.action-bar-wrap { background: linear-gradient(180deg, rgba(255,255,255,0.62) 0%, rgba(240,246,251,0.52) 100%) !important; border-bottom: 1px solid rgba(255,255,255,0.6) !important; box-shadow: 0 6px 18px -12px rgba(11,30,54,0.35) !important; -webkit-backdrop-filter: blur(20px) saturate(180%) !important; backdrop-filter: blur(20px) saturate(180%) !important; }
 .action-bar .action-chip.gs.gs.gs,
 .action-bar .action-chip.gs.on-light.on-light.on-light {
   background:
     linear-gradient(180deg, rgba(255,255,255,0.34) 0%, rgba(255,255,255,0.08) 42%, rgba(255,255,255,0.00) 60%),
     radial-gradient(120% 90% at 50% 125%, rgba(255,255,255,0.18) 0%, rgba(255,255,255,0) 55%),
-    rgba(0,0,0,0.34) !important;
+    rgba(0,0,0,0.58) !important;
   border: 0 !important; outline: 0 !important;
   color: #ffffff !important;
   text-shadow: 0 1px 2px rgba(0,0,0,0.55) !important;
@@ -6803,7 +6803,7 @@ a:hover > .g-hero .g-knob, .g-hero:hover .g-knob { transform: translateY(-50%) t
 .action-bar .action-chip.gs.on-light.on-light.on-light:hover {
   background:
     linear-gradient(180deg, rgba(255,255,255,0.42) 0%, rgba(255,255,255,0.12) 42%, rgba(255,255,255,0.00) 60%),
-    rgba(0,0,0,0.44) !important;
+    rgba(0,0,0,0.70) !important;
   border: 0 !important; color: #ffffff !important;
 }
 @keyframes pillSheen { 0%, 60% { left: -60%; } 100% { left: 130%; } }
